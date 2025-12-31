@@ -1,0 +1,12 @@
+project_name: "AI-Assisted Data Labeling Pipeline"
+version: "0.1.0"
+
+paths:
+  data_raw: "data/01_raw"
+  data_intermediate: "data/02_intermediate"
+  data_final: "data/03_final"
+
+pipeline:
+  seed_size: 50
+  batch_size: 32
+  log_level: "INFO"

@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+sentence-transformers
+matplotlib
+plotly
+scipy
+shapely
+google-generativeai
+pyyaml
+jupyter

@@ -1,0 +1,14 @@
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+  device: "cpu" # or "cuda"
+
+clustering:
+  algorithm: "kmeans" # or "dbscan", "hdbscan"
+  n_clusters: 10 # Initial guess, can be dynamic
+
+llm:
+  provider: "gemini" # or "openai"
+  model: "gemini-1.5-pro"
+  temperature: 0.2
+  max_output_tokens: 1024
